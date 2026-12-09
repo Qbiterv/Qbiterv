@@ -20,7 +20,7 @@ I build things end to end, from Java backends to TypeScript frontends, and Minec
 
 <a href="https://skumasz.pl"><img src="assets/project-skumasz.svg" alt="Skumasz, my main project: an interactive INF.03 exam-prep course with animated lessons, quizzes and hands-on tasks. skumasz.pl" width="100%" /></a>
 
-<img src="assets/project-zoocompany.svg" alt="zoocompany, in the works: a family of SaaS products (zooauth, zoopayments, zoogames, zooerp, zoocrm, zoopos) under one panel" width="100%" />
+<a href="https://zoocompany.xyz"><img src="assets/project-zoocompany.svg" alt="zoocompany, in the works: a family of SaaS products (zooauth, zoopayments, zoogames, zooerp, zoocrm, zoopos) under one panel. zoocompany.xyz" width="100%" /></a>
 
 <img src="assets/h-highlights.svg" alt="Highlights" />
 

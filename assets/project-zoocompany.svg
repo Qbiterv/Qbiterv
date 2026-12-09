@@ -5,7 +5,7 @@
       <rect x=".5" y=".5" width="126" height="24" rx="12" fill="#09101a" stroke="#1c2a40"/>
       <text x="63.5" y="16.5" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#8b9bb4" text-anchor="middle">IN THE WORKS</text>
     </g>
-    
+    <text x="968" y="46" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8b9bb4" text-anchor="end">zoocompany.xyz</text>
     <text x="32" y="102" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#e8eefb">zoocompany</text>
     <text x="32" y="130" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#c5d0e3">A family of SaaS products for developers, each usable on its own or together.</text>
     <text x="32" y="153" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#8b9bb4">Auth, payments, game-server stores and more, all under one panel.</text>
