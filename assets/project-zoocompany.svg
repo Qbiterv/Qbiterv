@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="zoocompany, in the works: a family of SaaS products (zooauth, zoopayments, zoogames, zooerp, zoocrm, zoopos) under one panel"><title>zoocompany, in the works: a family of SaaS products (zooauth, zoopayments, zoogames, zooerp, zoocrm, zoopos) under one panel</title><defs><linearGradient id="pg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0d1422"/><stop offset="1" stop-color="#0c121d"/></linearGradient></defs>
+    <rect x=".5" y=".5" width="999" height="219" rx="18" fill="url(#pg)" stroke="#1c2a40"/>
+    <rect x=".5" y="28" width="3" height="164" rx="1.5" fill="#1c2a40"/>
+    <g transform="translate(32 28)">
+      <rect x=".5" y=".5" width="126" height="24" rx="12" fill="#09101a" stroke="#1c2a40"/>
+      <text x="63.5" y="16.5" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#8b9bb4" text-anchor="middle">IN THE WORKS</text>
+    </g>
+    
+    <text x="32" y="102" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-1" fill="#e8eefb">zoocompany</text>
+    <text x="32" y="130" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#c5d0e3">A family of SaaS products for developers, each usable on its own or together.</text>
+    <text x="32" y="153" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#8b9bb4">Auth, payments, game-server stores and more, all under one panel.</text>
+    <g transform="translate(32 172)">
+      <rect x=".5" y=".5" width="76" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="38.5" y="18" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="500" fill="#c5d0e3" text-anchor="middle">zooauth</text>
+    </g><g transform="translate(117 172)">
+      <rect x=".5" y=".5" width="107" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="54" y="18" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="500" fill="#c5d0e3" text-anchor="middle">zoopayments</text>
+    </g><g transform="translate(233 172)">
+      <rect x=".5" y=".5" width="84" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="42.5" y="18" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="500" fill="#c5d0e3" text-anchor="middle">zoogames</text>
+    </g><g transform="translate(326 172)">
+      <rect x=".5" y=".5" width="69" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="35" y="18" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="500" fill="#c5d0e3" text-anchor="middle">zooerp</text>
+    </g><g transform="translate(404 172)">
+      <rect x=".5" y=".5" width="69" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="35" y="18" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="500" fill="#c5d0e3" text-anchor="middle">zoocrm</text>
+    </g><g transform="translate(482 172)">
+      <rect x=".5" y=".5" width="69" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="35" y="18" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="500" fill="#c5d0e3" text-anchor="middle">zoopos</text>
+    </g></svg>

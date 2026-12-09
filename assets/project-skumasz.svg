@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Skumasz, my main project: an interactive INF.03 exam-prep course with animated lessons, quizzes and hands-on tasks. skumasz.pl"><title>Skumasz, my main project: an interactive INF.03 exam-prep course with animated lessons, quizzes and hands-on tasks. skumasz.pl</title><defs><linearGradient id="pg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#0e1a31"/><stop offset="1" stop-color="#0c121d"/></linearGradient></defs>
+    <rect x=".5" y=".5" width="999" height="219" rx="18" fill="url(#pg)" stroke="#2d58a0"/>
+    <rect x=".5" y="28" width="3" height="164" rx="1.5" fill="#3d85ff"/>
+    <g transform="translate(32 28)">
+      <rect x=".5" y=".5" width="126" height="24" rx="12" fill="#0c1a33" stroke="#2e5ca9"/>
+      <text x="63.5" y="16.5" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" letter-spacing="1.4" fill="#3d85ff" text-anchor="middle">MAIN PROJECT</text>
+    </g>
+    <text x="968" y="46" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8b9bb4" text-anchor="end">skumasz.pl</text>
+    <text x="32" y="102" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#e8eefb">Skumasz</text>
+    <text x="32" y="130" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#c5d0e3">Interactive exam prep for INF.03: animated lessons, quizzes and hands-on tasks.</text>
+    <text x="32" y="153" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" fill="#8b9bb4">I work on the platform, the lessons and the marketing behind it.</text>
+    <g transform="translate(32 172)">
+      <rect x=".5" y=".5" width="133" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="67" y="18" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#c5d0e3" text-anchor="middle">Animated lessons</text>
+    </g><g transform="translate(174 172)">
+      <rect x=".5" y=".5" width="71" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="36" y="18" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#c5d0e3" text-anchor="middle">Quizzes</text>
+    </g><g transform="translate(254 172)">
+      <rect x=".5" y=".5" width="127" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="64" y="18" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#c5d0e3" text-anchor="middle">Practical tasks</text>
+    </g><g transform="translate(390 172)">
+      <rect x=".5" y=".5" width="71" height="27" rx="13.5" fill="#09101a" stroke="#1c2a40"/>
+      <text x="36" y="18" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#c5d0e3" text-anchor="middle">Next.js</text>
+    </g></svg>

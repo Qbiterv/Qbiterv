@@ -8,30 +8,26 @@
 <a href="https://www.linkedin.com/in/qbiter"><img src="assets/pill-linkedin.svg" alt="LinkedIn" height="42" /></a>&nbsp;
 <a href="https://discord.com/users/385119411427606541"><img src="assets/pill-discord.svg" alt="Discord: qbiter" height="42" /></a>
 
-</div> 
-
+<br />
 <br />
 
-<img src="assets/h-about.svg" alt="about" width="100%" />
+Full-stack developer from Poland, studying programming at a technical school.<br />
+I build things end to end, from Java backends to TypeScript frontends, and Minecraft is still what I love most.
 
-<img src="assets/about.svg" alt="About Jakub: full-stack developer from Poland working with Java, TypeScript, Spring Boot, Next.js and Docker, member of EternalCode Team, with a love for Minecraft" width="100%" />
+</div>
 
-<br />
+<img src="assets/h-projects.svg" alt="Projects" />
 
-I'm a full-stack developer from Poland, studying programming at a technical school. I like building things end to end, from Java backends to TypeScript frontends, and Minecraft is still the thing I love most.
+<a href="https://skumasz.pl"><img src="assets/project-skumasz.svg" alt="Skumasz, my main project: an interactive INF.03 exam-prep course with animated lessons, quizzes and hands-on tasks. skumasz.pl" width="100%" /></a>
 
-<br />
+<img src="assets/project-zoocompany.svg" alt="zoocompany, in the works: a family of SaaS products (zooauth, zoopayments, zoogames, zooerp, zoocrm, zoopos) under one panel" width="100%" />
 
-<img src="assets/h-highlights.svg" alt="highlights" width="100%" />
+<img src="assets/h-highlights.svg" alt="Highlights" />
 
-<img src="assets/highlights.svg" alt="Highlights: Technology Innovation Olympiad finalist, academic scholarship, EternalCode Team member, internships in production codebases" width="100%" />
+<img src="assets/highlights.svg" alt="Highlights: three-time academic scholarship holder, Technology Innovation Olympiad finalist, EternalCode Team member, internships in production codebases" width="100%" />
 
-<br />
+<img src="assets/h-stack.svg" alt="Stack" />
 
-<img src="assets/h-stack.svg" alt="stack" width="100%" />
-
-<img src="assets/stack.svg" alt="Tech stack: Java and TypeScript at the core; also JavaScript, C++, C, C#, PHP, HTML and CSS; Spring Boot, React, Next.js, Unity; MariaDB, Redis, Docker, Kubernetes, AWS, Git" width="100%" />
-
-<br />
+<img src="assets/stack.svg" alt="Tech stack. Languages: Java, TypeScript, JavaScript, C++, C, C#, PHP, HTML5, CSS. Frameworks: Spring Boot, React, Next.js, Unity. Infra and data: MariaDB, Redis, Docker, Kubernetes, AWS, Git" width="100%" />
 
 <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%" />
